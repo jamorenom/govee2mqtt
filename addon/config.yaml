@@ -1,7 +1,7 @@
 name: Govee to MQTT Bridge (jamorenom fork)
 # No image: Home Assistant builds this add-on locally from addon/Dockerfile,
-# which copies the binary from ghcr.io/jamorenom/govee2mqtt:latest
-version: "2026.12.08-fork1"
+# which compiles govee2mqtt from this fork's source (takes ~10-15 min).
+version: "2026.12.08-fork2"
 slug: govee2mqtt
 description: Control Govee Devices
 url: https://github.com/jamorenom/govee2mqtt
